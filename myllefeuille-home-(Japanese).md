@@ -10,6 +10,7 @@ myllefeuille は、wiki様のマークアップを使用する簡易ナレッジ
 1. 任意のディレクトリを用意し、git clone git://github.com/masquam/myllefeuille.git を実行します。
 1. myllefeuille ディレクトリにて、 npm install を実行します。
 1. config ディレクトリの config.js.sample ファイルを config.js としてコピーし、必要に応じて編集します。
+1. config ディレクトリの resource-ja.js.sample ファイルをコピーして resource.js とします。
 1. tools ディレクトリにて。 node ./createuser.js を実行して、新規ユーザー(testuser)を作成します。
 1. myllefeuille ディレクトリにて、 npm start を実行します。
 
